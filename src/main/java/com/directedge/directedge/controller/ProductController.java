@@ -14,6 +14,7 @@ import org.springframework.web.bind.annotation.RestController;
 
 import com.directedge.directedge.model.Product;
 import com.directedge.directedge.service.ProductService;
+import jakarta.validation.Valid;
 
 @RestController
 @RequestMapping("/products")
@@ -31,12 +32,12 @@ public class ProductController {
     }
 
     @PostMapping
-    public Product add(@RequestBody Product product) {
+    public Product add(@Valid @RequestBody Product product) {
         return service.add(product);
     }
 
     @PutMapping("/{id}")
-    public Product update(@PathVariable Long id, @RequestBody Product product) {
+    public Product update(@Valid @PathVariable Long id, @Valid @RequestBody Product product) {
         return service.update(id, product);
     }
 
