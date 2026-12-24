@@ -45,7 +45,7 @@ public class ProductController {
 
     @PatchMapping("/{id}/add-stock")
     public Product addStock(@PathVariable Long id, @RequestParam int amount) {
-        Product product = repository.findById(id).orElseThrow();
+        Product product = repository.findById(id).orElseThrow(() -> new ProductNotFoundException(id));
         product.setQuantity(product.getQuantity() + amount);
         return repository.save(product);
     }
