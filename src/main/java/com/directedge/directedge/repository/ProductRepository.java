@@ -1,6 +1,8 @@
-package com.directedge.directedge;
+package com.directedge.directedge.repository;
 
 import org.springframework.data.jpa.repository.JpaRepository;
+
+import com.directedge.directedge.model.Product;
 
 //this is the helper that talks to the database
 //it's empty because the spring writes the code for me

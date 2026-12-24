@@ -1,4 +1,4 @@
-package com.directedge.directedge;
+package com.directedge.directedge.model;
 
 import jakarta.persistence.Entity;
 import jakarta.persistence.GeneratedValue;
@@ -12,7 +12,7 @@ public class Product {
     @Id
     //this is the unique number for each row
     //mysql fills the id by itself
-    
+
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
 

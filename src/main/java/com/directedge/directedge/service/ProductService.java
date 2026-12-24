@@ -1,7 +1,11 @@
-package com.directedge.directedge;
+package com.directedge.directedge.service;
 
 import java.util.List;
 import org.springframework.stereotype.Service;
+
+import com.directedge.directedge.exception.ProductNotFoundException;
+import com.directedge.directedge.model.Product;
+import com.directedge.directedge.repository.ProductRepository;
 
 @Service
 public class ProductService {

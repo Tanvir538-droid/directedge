@@ -1,4 +1,4 @@
-package com.directedge.directedge;
+package com.directedge.directedge.exception;
 
 import java.util.Map;
 import org.springframework.http.HttpStatus;

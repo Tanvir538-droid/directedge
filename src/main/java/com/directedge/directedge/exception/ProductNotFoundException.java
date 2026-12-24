@@ -1,4 +1,4 @@
-package com.directedge.directedge;
+package com.directedge.directedge.exception;
 
 public class ProductNotFoundException extends RuntimeException{
 
